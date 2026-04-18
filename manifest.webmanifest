@@ -1,0 +1,11 @@
+{
+  "name": "Strong Senior",
+  "short_name": "StrongSenior",
+  "description": "Senior-friendly strength and mobility planner with chair options.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#0f766e",
+  "orientation": "portrait",
+  "lang": "en"
+}

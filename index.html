@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Senior-friendly strength and mobility exercise planner with chair options."
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Strong Senior</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="card">
+        <h1>Strong Senior</h1>
+        <p class="lead">
+          Safe strength and mobility workouts using resistance bands and weights
+          up to 10 lbs.
+        </p>
+      </header>
+
+      <section class="card controls" aria-labelledby="settings-title">
+        <h2 id="settings-title">Your Settings</h2>
+
+        <label class="toggle-row" for="chairOnly">
+          <span>Show seated/chair exercises only</span>
+          <input id="chairOnly" type="checkbox" />
+        </label>
+
+        <label for="level">Difficulty</label>
+        <select id="level" aria-label="Exercise difficulty">
+          <option value="beginner">Beginner</option>
+          <option value="steady">Steady</option>
+          <option value="active">Active</option>
+        </select>
+      </section>
+
+      <section class="card" aria-labelledby="exercise-title">
+        <div class="section-title-row">
+          <h2 id="exercise-title">Exercise Library</h2>
+          <button id="refreshExercises" class="secondary">Refresh</button>
+        </div>
+        <p class="small">
+          Tip: Move slowly, breathe normally, and stop if pain, dizziness, or
+          shortness of breath occurs.
+        </p>
+        <ul id="exerciseList" class="exercise-list" aria-live="polite"></ul>
+      </section>
+
+      <section class="card" aria-labelledby="plan-title">
+        <div class="section-title-row">
+          <h2 id="plan-title">Weekly Plan (3 Days)</h2>
+          <button id="generatePlan">Create Plan</button>
+        </div>
+        <p class="small">
+          Built around Monday, Wednesday, and Friday to support recovery days.
+        </p>
+        <div id="weeklyPlan" class="weekly-plan" aria-live="polite"></div>
+      </section>
+
+      <section class="card" aria-labelledby="goal-title">
+        <h2 id="goal-title">How This Helps</h2>
+        <ul class="benefits">
+          <li>Improves muscle strength in legs, core, chest, and back</li>
+          <li>Supports mobility for daily tasks and safer movement</li>
+          <li>Includes balance work to help reduce fall risk</li>
+          <li>Offers seated/chair alternatives for limited mobility</li>
+        </ul>
+      </section>
+
+      <section class="card" aria-labelledby="guidelines-title">
+        <h2 id="guidelines-title">Guideline Basis</h2>
+        <p class="small">
+          Program design aligns with common older-adult fitness guidance from:
+        </p>
+        <ul class="guidelines">
+          <li>
+            CDC Physical Activity Guidelines for older adults (muscle
+            strengthening and balance)
+          </li>
+          <li>ACSM older adult resistance and mobility recommendations</li>
+          <li>NIA guidance on safe strength training for seniors</li>
+        </ul>
+        <p class="small">
+          This app is educational and not a medical diagnosis or treatment
+          tool.
+        </p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
